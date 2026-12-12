@@ -27,6 +27,7 @@ export default function Navbar() {
     { label: "About Us", href: "/about-us" },
     { label: "Contact Us", href: "/contact-us" },
     { label: "Partner with us", href: "/partner" },
+    { label: "Hotels", href: "/hotels" },
   ];
 
   const hotels = ["The Grand Lux", "Oceanview Retreat", "Mountain Escape"];
@@ -71,7 +72,7 @@ export default function Navbar() {
           ))}
 
           {/* Hotels Dropdown using group hover */}
-          <div className="relative group">
+          {/* <div className="relative group">
             <button
               className={`flex items-center gap-1 transition hover:text-purple-600 hover:-translate-y-0.5 ${
                 pathname.startsWith("/hotels")
@@ -93,10 +94,10 @@ export default function Navbar() {
                   d="M19 9l-7 7-7-7"
                 />
               </svg>
-            </button>
+            </button> */}
 
             {/* Dropdown Menu */}
-            <div className="absolute top-full left-0 mt-2 w-48 bg-white text-gray-900 rounded-md shadow-lg overflow-hidden opacity-0 invisible group-hover:visible group-hover:opacity-100 transition-all duration-200">
+            {/* <div className="absolute top-full left-0 mt-2 w-48 bg-white text-gray-900 rounded-md shadow-lg overflow-hidden opacity-0 invisible group-hover:visible group-hover:opacity-100 transition-all duration-200">
               {hotels.map((hotel, index) => (
                 <Link
                   key={index}
@@ -107,7 +108,7 @@ export default function Navbar() {
                 </Link>
               ))}
             </div>
-          </div>
+          </div> */}
         </div>
 
         {/* Auth Buttons */}

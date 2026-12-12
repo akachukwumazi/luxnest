@@ -2,7 +2,7 @@
 
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
-import SearchBar from "../components/SearchBar";
+import SearchBar from "../components/search/SearchBar";
 import FeaturedHotels from "../components/FeaturedHotels";
 import Features from "../components/Features";
 import Testimonials from "../components/Testimonials";

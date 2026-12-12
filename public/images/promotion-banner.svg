@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1440" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#160F2C"/>
+      <stop offset=".48" stop-color="#49304E"/>
+      <stop offset=".78" stop-color="#D47C60"/>
+      <stop offset="1" stop-color="#F0B16A"/>
+    </linearGradient>
+    <radialGradient id="sunset" cx="0" cy="0" r="1" gradientTransform="matrix(0 240 -370 0 1030 230)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD99A" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#F59B69" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="910" y1="220" x2="1080" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D99177"/>
+      <stop offset=".45" stop-color="#43506B"/>
+      <stop offset="1" stop-color="#17152D"/>
+    </linearGradient>
+    <linearGradient id="villa" x1="1030" y1="76" x2="1340" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE3B2"/>
+      <stop offset=".45" stop-color="#B9866B"/>
+      <stop offset="1" stop-color="#49334A"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171128" stop-opacity=".96"/>
+      <stop offset=".72" stop-color="#171128" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#171128" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v420H0z"/>
+  <path fill="url(#sunset)" d="M0 0h1440v420H0z"/>
+  <circle cx="1020" cy="214" r="63" fill="#FFD49A" fill-opacity=".72"/>
+  <path d="M0 221c181-25 308 14 460-1 178-18 280-49 436-24 154 25 297 14 544-9v233H0V221Z" fill="url(#water)"/>
+  <path d="M790 252c133-18 232-11 350-24 105-11 194-22 300-30" stroke="#FFD7A1" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M878 279c65-6 153-5 231-14m-271 33c83-8 197-1 291-13m-340 38c122-11 225 2 345-13m-305 46c100-7 194 3 294-5m-390 37c116-10 207 5 331-4" stroke="#F7C394" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+  <path d="M950 195h490v37H950z" fill="#4B3448"/>
+  <path d="m1010 94 156-62 180 62v18h-336V94Z" fill="#30263B"/>
+  <path d="M1030 106h302v89h-302z" fill="url(#villa)"/>
+  <path d="M1046 119h93v76h-93zm111 0h82v76h-82zm100 0h61v76h-61z" fill="#2C2B3F"/>
+  <path d="M1053 126h78v63h-78zm111 0h68v63h-68zm100 0h47v63h-47z" fill="#F6B978" fill-opacity=".72"/>
+  <path d="M1017 105h326v12h-326z" fill="#E5B17C"/>
+  <path d="m1000 203 381 1v13l-381-1z" fill="#2D263B"/>
+  <path d="M1080 233h360v12h-360zm-47 15h407v9h-407z" fill="#78516A"/>
+  <path d="M1120 258h320v7h-320zm-135 15h455v5H985z" fill="#C18A79" fill-opacity=".8"/>
+  <path d="M1285 75c-29-35-42-61-32-75m32 75c-4-38 4-61 24-75m-24 75c20-37 43-54 70-56m-70 56c38-25 68-31 94-23m-94 23c-39-22-66-25-91-16" stroke="#17152D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1284 73c-4 45-9 80-20 126" stroke="#211A2D" stroke-width="11" stroke-linecap="round"/>
+  <path d="M136 295c28-42 63-53 102-49-25 15-44 34-56 58 26-28 55-39 90-35-30 20-53 42-67 67 34-26 67-30 101-21-38 16-70 40-94 69H112c10-34 19-64 24-89Z" fill="#120F25" fill-opacity=".8"/>
+  <path d="M173 315c3-51 1-89-11-119m11 119c-13-41-34-69-64-83m64 83c18-44 43-71 77-81m-77 81c-2-45 8-77 29-101" stroke="#171228" stroke-width="9" stroke-linecap="round"/>
+  <path fill="url(#shade)" d="M0 0h1440v420H0z"/>
+</svg>

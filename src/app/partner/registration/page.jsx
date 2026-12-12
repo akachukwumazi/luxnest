@@ -8,6 +8,7 @@ import PropertyAssets from "@/components/partnership/PropertyAssets";
 
 const Page = () => {
   const [step, setStep] = useState(1);
+  const [data, setData] = useState({})
 
   const nextStep = () => {
     setStep((prev) => Math.min(prev + 1, steps.length));
